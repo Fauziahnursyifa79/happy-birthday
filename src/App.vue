@@ -25,22 +25,24 @@ const pengirim = ref('Someone Who Loves You')
 const lilinMati = ref(false)
 const confettiAktif = ref(false)
 
+const base = import.meta.env.BASE_URL
+
 const fotoKenangan = [
-  { src: '/images/foto1.jpeg', caption: 'Beautiful Memories' },
-  { src: '/images/foto2.jpg', caption: 'A Special Moment' },
-  { src: '/images/foto3.jpg', caption: 'Little Happiness' },
-  { src: '/images/foto4.jpg', caption: 'Forever Remembered' }
+  { src: `${base}images/foto1.jpeg`, caption: 'Beautiful Memories' },
+  { src: `${base}images/foto2.jpg`, caption: 'A Special Moment' },
+  { src: `${base}images/foto3.jpg`, caption: 'Little Happiness' },
+  { src: `${base}images/foto4.jpg`, caption: 'Forever Remembered' }
 ]
 
-const fotoCerita = '/images/foto5.jpg'
+const fotoCerita = `${base}images/foto5.jpg`
 
 const fotoSpesial = [
-  '/images/foto6.jpg',
-  '/images/foto3.jpg',
-  '/images/foto4.jpg'
+  `${base}images/foto6.jpg`,
+  `${base}images/foto3.jpg`,
+  `${base}images/foto4.jpg`
 ]
 
-const fotoPengirim = '/images/animasiii (1).png'
+const fotoPengirim = `${base}images/animasi.png`
 
 const warnaConfetti = [
   '#49352B',
