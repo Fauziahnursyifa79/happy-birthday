@@ -42,7 +42,7 @@ const fotoSpesial = [
   `${base}images/foto4.jpg`
 ]
 
-const fotoPengirim = `${base}images/animasi.png`
+const fotoPengirim = `${base}images/animasiii (1).png`
 
 const warnaConfetti = [
   '#49352B',
